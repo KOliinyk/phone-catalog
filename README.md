@@ -25,14 +25,7 @@ A responsive e-commerce web application for browsing smartphones, tablets, and a
 ## Getting Started
 
 1. Clone the repository:
-   git clone https://github.com/KOliinyk/phone-catalog.git
-   cd phone-catalog
 
-2. Install dependencies:
-   npm install
-
-3. Run the development server:
-   npm start
-
-4. Build for production:
-   npm run build
+```bash
+git clone [https://github.com/KOliinyk/phone-catalog.git](https://github.com/KOliinyk/phone-catalog.git)
+cd phone-catalog
