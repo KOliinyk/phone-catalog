@@ -36,7 +36,7 @@ export const Favorites: React.FC = () => {
 
       <h1 className="favorites-page__title">{t('favorites')}</h1>
       <p className="favorites-page__count">
-        {state.items.length} {t('models') || 'models'}
+        {state.items.length} {state.items.length === 1 ? t('item') : t('items')}
       </p>
 
       {state.items.length === 0 ? (

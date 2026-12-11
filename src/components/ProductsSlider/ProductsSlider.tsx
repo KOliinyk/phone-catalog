@@ -23,6 +23,9 @@ export const ProductsSlider = ({ title, type = 'hot' }: Props) => {
   const sliderRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    setIsLoading(true);
+    setError(false);
+
     getProducts()
       .then(data => {
         let selectedProducts: Product[];
@@ -81,7 +84,7 @@ export const ProductsSlider = ({ title, type = 'hot' }: Props) => {
           </button>
 
           <button type="button" onClick={scrollRight} aria-label={t('next')}>
-            &#8249;
+            &#8250;
           </button>
         </div>
       </div>
