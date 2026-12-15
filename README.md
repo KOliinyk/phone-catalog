@@ -30,26 +30,40 @@ An online gadget storefront built with React, TypeScript, and Vite (`HashRouter`
 
 ## Project Structure
 
+```text
 src/
-├── components/       # Reusable UI components (Header, Footer, ProductCard, Loader, etc.)
-├── context/          # Global state providers (Cart, Favorites, Theme, Language)
-├── pages/            # Route-level pages (Home, Phones, Tablets, Accessories, ProductDetails, Cart, Favorites, NotFound)
-├── types/            # TypeScript interfaces and types
-├── utils/            # Helper functions and localization dictionary
-├── App.tsx           # Root component and routing configuration
-└── main.tsx          # Application entry point
+├── components/   # Reusable UI components (Header, Footer, ProductCard, Loader, etc.)
+├── context/      # Global state providers (Cart, Favorites, Theme, Language)
+├── pages/        # Route-level pages (Home, Phones, Tablets, Accessories, ProductDetails, Cart, Favorites, NotFound)
+├── types/        # TypeScript interfaces and types
+├── utils/        # Helper functions and localization dictionary
+├── App.tsx       # Root component and routing configuration
+└── main.tsx      # Application entry point
+```
 
 ## Getting Started
 
-- Clone the repository:
+1. Clone the repository:
+
+```bash
 git clone https://github.com/KOliinyk/phone-catalog.git
 cd phone-catalog
+```
 
-- Install dependencies:
+2. Install dependencies:
+
+```bash
 npm install
+```
 
-- Run the development server:
+3. Run the development server:
+
+```bash
 npm run dev
+```
 
-- Build for production:
+4. Build for production:
+
+```bash
 npm run build
+```
